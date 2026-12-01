@@ -94,6 +94,7 @@
 
 ## Go 
 
+- [jstarks/npiperelay](https://github.com/jstarks/npiperelay) - npiperelay allows you to access Windows named pipes from WSL
 - [direnv/direnv](https://github.com/direnv/direnv) - unclutter your .profile
 - [thoas/picfit](https://github.com/thoas/picfit) - An image resizing server written in Go
 - [h2non/imaginary](https://github.com/h2non/imaginary) - Fast, simple, scalable, Docker-ready HTTP microservice for high-level image processing
@@ -498,7 +499,7 @@
 - [solariumphp/solarium](https://github.com/solariumphp/solarium) - PHP Solr client library
 - [bibliocoll/sru2alephsequential](https://github.com/bibliocoll/sru2alephsequential) - send queries to an SRU server and write answers to Aleph Sequential file
 - [elementor/wp2static](https://github.com/elementor/wp2static) - WordPress static site generator for security, performance and cost benefits
-- [datenstrom/yellow](https://github.com/datenstrom/yellow) - Datenstrom Yellow is for people who make small websites.
+- [annaesvensson/yellow](https://github.com/annaesvensson/yellow) - Yellow is for people who make small websites.
 - [CouscousPHP/Couscous](https://github.com/CouscousPHP/Couscous) - Couscous is good.
 - [thephpleague/plates](https://github.com/thephpleague/plates) - Native PHP template system
 - [Codeception/Codeception](https://github.com/Codeception/Codeception) - Full-stack testing PHP framework
