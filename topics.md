@@ -970,6 +970,7 @@
 
 ## others 
 
+- [jstarks/npiperelay](https://github.com/jstarks/npiperelay) - npiperelay allows you to access Windows named pipes from WSL
 - [todeveni/php-repo-matrix](https://github.com/todeveni/php-repo-matrix) - HTML matrix of PHP versions for ppa:ondrej/php and deb.sury.org/php
 - [microsoft/mdatp-xplat](https://github.com/microsoft/mdatp-xplat) - Microsoft Defender for macOS/Linux - config samples, auxiliary tools
 - [tutunak/awesome-url-shortener](https://github.com/tutunak/awesome-url-shortener) - A curated list of URL shorteners — hosted services, self-hosted open-source projects, and what's been discontinued.
@@ -1201,7 +1202,7 @@
 - [DataTables/DataTablesSrc](https://github.com/DataTables/DataTablesSrc) - DataTables source repository
 - [tobiasahlin/SpinKit](https://github.com/tobiasahlin/SpinKit) - A collection of loading indicators animated with CSS
 - [elementor/wp2static](https://github.com/elementor/wp2static) - WordPress static site generator for security, performance and cost benefits
-- [datenstrom/yellow](https://github.com/datenstrom/yellow) - Datenstrom Yellow is for people who make small websites.
+- [annaesvensson/yellow](https://github.com/annaesvensson/yellow) - Yellow is for people who make small websites.
 - [thephpleague/plates](https://github.com/thephpleague/plates) - Native PHP template system
 - [matecat/MateCat](https://github.com/matecat/MateCat) - MateCat is an AI driven translation tool for language industry professionals. Matecat makes machine translation post-editing and project outsourcing easy.
 - [trac-hacks/trac-subtickets-plugin](https://github.com/trac-hacks/trac-subtickets-plugin) - A sub-ticket support plugin for trac
