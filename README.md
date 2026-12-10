@@ -33,6 +33,7 @@
 - [Shell](#shell)
 - [TeX](#tex)
 - [TypeScript](#typescript)
+- [Vim Script](#vim-script)
 - [Vue](#vue)
 - [XQuery](#xquery)
 - [XSLT](#xslt)
@@ -59,7 +60,7 @@
 
 - [microsoft/terminal](https://github.com/microsoft/terminal) - The new Windows Terminal and the original Windows console host, all in the same place!
 - [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) - Tesseract Open Source OCR Engine (main repository)
-- [indexdata/yazproxy](https://github.com/indexdata/yazproxy) - Z39.50 proxy
+- [indexdata/yazproxy](https://github.com/indexdata/yazproxy) - Z39.50 Proxy
 - [KDE/ghostwriter](https://github.com/KDE/ghostwriter) - Text editor for Markdown
 
 ## CSS 
@@ -179,6 +180,7 @@
 
 ## JavaScript 
 
+- [FaridZelli/Toggley](https://github.com/FaridZelli/Toggley) - Light/Dark mode toggle button for Firefox 🦊
 - [nezanuha/markdown-text-editor](https://github.com/nezanuha/markdown-text-editor) - A markdown editor that enhances your textarea instead of replacing it, so form submission, validation and required fields keep working.
 - [zachleat/glyphhanger](https://github.com/zachleat/glyphhanger) - Your web font utility belt. It can subset web fonts. It can find unicode-ranges for you automatically. It makes julienne fries.
 - [hlorenzi/font-js](https://github.com/hlorenzi/font-js) - 🔠 Visually inspect .otf/.ttf/.otc/.ttc glyphs online, and extract glyph images and metadata through the command line! -- https://hlorenzi.github.io/font-js/
@@ -657,6 +659,11 @@
 - [markdown-it/markdown-it](https://github.com/markdown-it/markdown-it) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
 - [sachinchoolur/lightGallery](https://github.com/sachinchoolur/lightGallery) - A customizable, modular, responsive, lightbox gallery plugin.
 - [iconify/icon-sets](https://github.com/iconify/icon-sets) - 200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically several times a week.
+
+## Vim Script 
+
+- [junegunn/vim-plug](https://github.com/junegunn/vim-plug) - :hibiscus: Minimalist Vim Plugin Manager
+- [vim-polyglot/vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) - A solid language pack for Vim.
 
 ## Vue 
 
