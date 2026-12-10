@@ -158,6 +158,7 @@
 - [ui](#ui)
 - [vagrant](#vagrant)
 - [video](#video)
+- [vim](#vim)
 - [visualization](#visualization)
 - [vscode](#vscode)
 - [vue](#vue)
@@ -977,6 +978,7 @@
 
 ## others 
 
+- [FaridZelli/Toggley](https://github.com/FaridZelli/Toggley) - Light/Dark mode toggle button for Firefox 🦊
 - [jstarks/npiperelay](https://github.com/jstarks/npiperelay) - npiperelay allows you to access Windows named pipes from WSL
 - [todeveni/php-repo-matrix](https://github.com/todeveni/php-repo-matrix) - HTML matrix of PHP versions for ppa:ondrej/php and deb.sury.org/php
 - [microsoft/mdatp-xplat](https://github.com/microsoft/mdatp-xplat) - Microsoft Defender for macOS/Linux - config samples, auxiliary tools
@@ -1172,7 +1174,7 @@
 - [zgrossbart/jdd](https://github.com/zgrossbart/jdd) - A semantic JSON compare tool
 - [bookdown/Bookdown.Project](https://github.com/bookdown/Bookdown.Project) - A skeleton project for Bookdown generation.
 - [h5bp/h5bp.github.io](https://github.com/h5bp/h5bp.github.io) - A website for the H5BP organization. Browse all the H5BP projects in one place.
-- [indexdata/yazproxy](https://github.com/indexdata/yazproxy) - Z39.50 proxy
+- [indexdata/yazproxy](https://github.com/indexdata/yazproxy) - Z39.50 Proxy
 - [indexdata/phpyaz](https://github.com/indexdata/phpyaz) - Z39.50 client for PHP
 - [matecat/MateCat-Filters](https://github.com/matecat/MateCat-Filters) - Convert any file to XLIFF and back with perfectly preserved formatting! Super easy API, plenty of supported formats and advanced segmentation.
 - [erusev/parsedown-extra](https://github.com/erusev/parsedown-extra) - Markdown Extra Extension for Parsedown
@@ -1581,6 +1583,11 @@
 ## video 
 
 - [sachinchoolur/lightGallery](https://github.com/sachinchoolur/lightGallery) - A customizable, modular, responsive, lightbox gallery plugin.
+
+## vim 
+
+- [junegunn/vim-plug](https://github.com/junegunn/vim-plug) - :hibiscus: Minimalist Vim Plugin Manager
+- [vim-polyglot/vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) - A solid language pack for Vim.
 
 ## visualization 
 
