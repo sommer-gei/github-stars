@@ -103,6 +103,7 @@
 - [treeverse/lakeFS](https://github.com/treeverse/lakeFS) - lakeFS - Data version control for your data lake | Git for data
 - [docker/compose](https://github.com/docker/compose) - Define and run multi-container applications with Docker
 - [ddev/ddev](https://github.com/ddev/ddev) - Docker-based local PHP+Node.js web development environments
+- [filegator/filegator](https://github.com/filegator/filegator) - Powerful Multi-User File Manager
 - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfi
 
 ## HTML 
@@ -448,7 +449,6 @@
 - [SajadKarim/vufind](https://github.com/SajadKarim/vufind) - A library resource discovery portal designed and developed for libraries by libraries
 - [catchpoint/WebPageTest](https://github.com/catchpoint/WebPageTest) - Official repository for WebPageTest
 - [misterunknown/ifm](https://github.com/misterunknown/ifm) - Improved File Manager
-- [filegator/filegator](https://github.com/filegator/filegator) - Powerful Multi-User File Manager
 - [prasathmani/tinyfilemanager](https://github.com/prasathmani/tinyfilemanager) - Single-file PHP file manager, browser and manage your files efficiently and easily with tinyfilemanager
 - [tematres/TemaTres-Vocabulary-Server](https://github.com/tematres/TemaTres-Vocabulary-Server) - Web application for management formal representations of knowledge, like controlled vocabularies, taxonomies, thesauri and glossaries
 - [matomo-org/plugin-LoginLdap](https://github.com/matomo-org/plugin-LoginLdap) - LDAP authentication and synchronization for Matomo.
