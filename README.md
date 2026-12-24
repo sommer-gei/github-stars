@@ -188,6 +188,7 @@
 - [rottingresearch/style-guide](https://github.com/rottingresearch/style-guide) - Official Style Guide for Rotting Research
 - [mdaines/viz-js](https://github.com/mdaines/viz-js) - Graphviz in your browser
 - [niklasl/ldtr](https://github.com/niklasl/ldtr) - Linked Data Transcriber
+- [davegallant/homelab](https://github.com/davegallant/homelab) - configuration for a number of self-hosted services
 - [funbox/beatrix](https://github.com/funbox/beatrix) - A tool to chop off useless fonts glyphs and convert TTF/OTF into WOFF & WOFF2
 - [skohub-io/skohub-vocabs](https://github.com/skohub-io/skohub-vocabs) - A lightweight tool to publish SKOS Vocabularies
 - [uswds/uswds](https://github.com/uswds/uswds) - The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.
@@ -536,7 +537,6 @@
 - [unicode-org/last-resort-font](https://github.com/unicode-org/last-resort-font) - Last Resort Font
 - [rottingresearch/rottingresearch](https://github.com/rottingresearch/rottingresearch) - A project devoted to helping academics and researchers provide robust citations and mitigate link rot.
 - [inveniosoftware/invenio-vocabularies](https://github.com/inveniosoftware/invenio-vocabularies) - Invenio module for managing vocabularies.
-- [davegallant/homelab](https://github.com/davegallant/homelab) - configuration for a number of self-hosted services
 - [ArchiveTeam/terroroftinytown](https://github.com/ArchiveTeam/terroroftinytown) - URLTeam's second generation of URL shortener archiving tools
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
 - [openownership/data-standard](https://github.com/openownership/data-standard) - The Beneficial Ownership Data Standard (BODS) is an open standard providing a specification for modelling and publishing information on the beneficial ownership and control of corporate vehicles
